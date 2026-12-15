@@ -32,7 +32,7 @@ tasks.withType(JavaCompile) {
 }
 
 ext {
-    helidonversion = '3.2.23'
+    helidonversion = '3.2.24'
     mainClass='io.helidon.microprofile.cdi.Main'
 }
 
